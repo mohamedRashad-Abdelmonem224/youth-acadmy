@@ -1,0 +1,13 @@
+<header>
+  <button (click)="top10.emit()">TOP 10#</button>
+  <button (click)="all.emit()">All Players</button>
+  <button *ngIf="isAdmin" class="admin-btn" (click)="adminReview.emit()">مراجعة الطلبات ⚙</button>
+  <select (change)="onFilterChange($any($event.target).value)">
+    <option value="all">All Positions</option>
+    <option value="ST">ST</option>
+    <option value="CM">CM</option>
+    <option value="CB">CB</option>
+    <option value="GK">GK</option>
+    <option value="RB">RB</option>
+  </select>
+</header>

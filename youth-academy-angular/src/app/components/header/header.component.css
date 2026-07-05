@@ -1,0 +1,12 @@
+header {
+  background: linear-gradient(90deg, #8b0000, #ff0000);
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.admin-btn {
+  background: orange;
+}

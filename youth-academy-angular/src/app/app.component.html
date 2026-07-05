@@ -1,0 +1,2 @@
+<app-auth *ngIf="!auth.currentUser()"></app-auth>
+<app-home *ngIf="auth.currentUser()"></app-home>

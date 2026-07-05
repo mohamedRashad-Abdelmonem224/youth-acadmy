@@ -1,0 +1,15 @@
+<div class="grid">
+  <div
+    class="card"
+    *ngFor="let p of players"
+    (click)="select.emit(p.id)"
+    [style.background-image]="getBackgroundImage(p)">
+    <div class="info">
+      <b>{{ p.name }}</b><br>
+      🏟 النادي: {{ p.team }}<br>
+      🏷 المركز: {{ p.position }}<br>
+      ⭐ تقييم: {{ p.rating[4] }}<br>
+      <span class="badge" [ngClass]="ai(p).cls">{{ ai(p).text }}</span>
+    </div>
+  </div>
+</div>

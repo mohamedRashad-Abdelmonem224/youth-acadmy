@@ -1,0 +1,31 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+.card {
+  height: 260px;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 2px solid red;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  cursor: pointer;
+}
+
+.info {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 8px;
+  width: 100%;
+  font-size: 12px;
+}
+
+.badge { padding: 3px 6px; border-radius: 5px; }
+.good { background: green; }
+.mid { background: gold; color: #000; }
+.bad { background: red; }

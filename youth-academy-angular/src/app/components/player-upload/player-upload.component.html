@@ -1,0 +1,41 @@
+<div id="playerUploadSection" style="max-width: 700px; margin: 30px auto; background: linear-gradient(145deg, #1a1a1a, #0d0d0d); padding: 40px; border-radius: 25px; border: 1px solid rgba(255, 0, 0, 0.2); box-shadow: 0 20px 50px rgba(0,0,0,0.5); text-align: center; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+
+  <h3 style="color: #ff0000; margin-bottom: 25px; font-size: 24px; font-weight: bold; text-shadow: 0 0 10px rgba(255,0,0,0.3);">
+    🚀 تقديم طلب انضمام وإضافة أرقامك
+  </h3>
+
+  <div style="display: flex; flex-direction: column; gap: 18px;">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+      <input [(ngModel)]="name" placeholder="👤 اسمك بالكامل" style="padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; outline: none; transition: 0.3s;">
+      <input [(ngModel)]="team" placeholder="🏟 النادي الحالي" style="padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; outline: none; transition: 0.3s;">
+    </div>
+
+    <div style="display: flex; gap: 12px;">
+      <div style="flex: 1; position: relative;">
+        <input [(ngModel)]="goals" type="number" placeholder="أهداف ⚽" style="width: 100%; padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; outline: none; text-align: center; box-sizing: border-box;">
+      </div>
+      <div style="flex: 1; position: relative;">
+        <input [(ngModel)]="assists" type="number" placeholder="أسيست 🎯" style="width: 100%; padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; outline: none; text-align: center; box-sizing: border-box;">
+      </div>
+      <div style="flex: 1; position: relative;">
+        <input [(ngModel)]="matches" type="number" placeholder="مباريات 🏟" style="width: 100%; padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; outline: none; text-align: center; box-sizing: border-box;">
+      </div>
+    </div>
+
+    <select [(ngModel)]="position" style="padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; cursor: pointer; outline: none;">
+      <option value="" disabled selected>🚩 اختر مركزك المفضل</option>
+      <option value="ST">ST - رأس حربة</option>
+      <option value="CM">CM - صانع ألعاب</option>
+      <option value="CB">CB - قلب دفاع</option>
+      <option value="GK">GK - حارس مرمى</option>
+    </select>
+
+    <input [(ngModel)]="img" placeholder="🖼 رابط صورتك الشخصية (Image URL)" style="padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; outline: none;">
+
+    <input [(ngModel)]="video" placeholder="🎥 رابط فيديو مهاراتك (YouTube)" style="padding: 14px; border-radius: 12px; background: #151515; color: #fff; border: 1px solid #333; outline: none;">
+
+    <button (click)="submit()" style="padding: 16px; margin-top: 15px; border-radius: 15px; border: none; background: linear-gradient(45deg, #cc0000, #ff0000); color: white; font-weight: bold; font-size: 18px; cursor: pointer; transition: 0.4s; box-shadow: 0 8px 20px rgba(255,0,0,0.3);">
+      ✅ إرسال الملف الفني للأدمن
+    </button>
+  </div>
+</div>

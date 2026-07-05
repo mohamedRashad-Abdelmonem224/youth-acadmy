@@ -1,0 +1,18 @@
+<div id="auth">
+  <div id="authBox">
+    <h1>Egypt Young Talents Platform</h1>
+    <p style="color:#ccc;font-size:14px;margin-bottom:15px">A Web Platform for Discovering Football Talents</p>
+    <h2>Register / Login</h2>
+    <input [(ngModel)]="username" placeholder="Username">
+    <input [(ngModel)]="password" type="password" placeholder="Password">
+    <select [(ngModel)]="role">
+      <option value="coach">coach</option>
+      <option value="scout">Scout</option>
+      <option value="player">player</option>
+      <option value="viewer">viewer</option>
+      <option value="admin">admin</option>
+    </select>
+    <button (click)="register()">Register</button>
+    <button (click)="login()">Login</button>
+  </div>
+</div>

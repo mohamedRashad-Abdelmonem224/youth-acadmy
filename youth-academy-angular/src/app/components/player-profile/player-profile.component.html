@@ -1,0 +1,19 @@
+<div id="profile">
+  <button (click)="back.emit()">⬅ Back</button>
+  <div class="box">
+    <img [src]="player.img">
+    <h2>{{ player.name }}</h2>
+    <p>
+      🏟 النادي: {{ player.team }} | 🏷 المركز: {{ player.position }}<br>
+      ⚽ أهداف: {{ player.stats.goals }} | 🎯 أسيست: {{ player.stats.assists }}<br>
+      🏟 {{ player.stats.matches }} مباراة | 🤖 {{ aiText() }}
+    </p>
+    <canvas #chartCanvas></canvas>
+    <iframe
+      *ngIf="player.video"
+      [src]="safeVideoUrl()"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>

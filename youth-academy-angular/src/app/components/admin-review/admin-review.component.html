@@ -1,0 +1,20 @@
+<div class="admin-review">
+  <h2 class="title">مراجعة طلبات الانضمام</h2>
+
+  <p class="empty" *ngIf="playerService.pendingPlayers().length === 0">
+    لا توجد طلبات جديدة
+  </p>
+
+  <div class="request-card" *ngFor="let p of playerService.pendingPlayers()">
+    <img [src]="p.img" alt="">
+    <div class="request-info">
+      <b>{{ p.name }}</b><br>
+      🏟 النادي: {{ p.team }} | 🏷 المركز: {{ p.position }}<br>
+      ⚽ {{ p.stats.goals }} | 🎯 {{ p.stats.assists }} | 🏟 {{ p.stats.matches }}
+    </div>
+    <div class="actions">
+      <button class="approve" (click)="approve(p.id)">✅ موافقة</button>
+      <button class="reject" (click)="reject(p.id)">❌ رفض</button>
+    </div>
+  </div>
+</div>

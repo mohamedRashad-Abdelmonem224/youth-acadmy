@@ -1,0 +1,29 @@
+<button id="logoutBtn" (click)="logout()">Logout</button>
+
+<app-header
+  [isAdmin]="isAdmin()"
+  (top10)="showTop10()"
+  (all)="showAll()"
+  (filter)="filterByPosition($event)"
+  (adminReview)="toggleAdminReview()">
+</app-header>
+
+<h2 id="sectionTitle">{{ sectionTitle() }}</h2>
+
+<app-player-upload *ngIf="isPlayer()"></app-player-upload>
+
+<ng-container [ngSwitch]="view()">
+  <app-player-list
+    *ngSwitchCase="'list'"
+    [players]="visiblePlayers()"
+    (select)="openPlayer($event)">
+  </app-player-list>
+
+  <app-player-profile
+    *ngSwitchCase="'profile'"
+    [player]="selectedPlayer()!"
+    (back)="back()">
+  </app-player-profile>
+
+  <app-admin-review *ngSwitchCase="'admin'"></app-admin-review>
+</ng-container>
